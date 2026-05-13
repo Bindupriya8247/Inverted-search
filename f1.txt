@@ -1,0 +1,15 @@
+hello world embedded systems design microcontroller programming
+hello world embedded systems design microcontroller programming
+data structures and algorithms are important in embedded systems
+real time systems are used in automation and robotics
+embedded systems use sensors actuators and controllers
+microcontroller programming includes gpio uart spi i2c pwm
+hello world how are you doing today
+learning c programming is important for embedded engineers
+memory management and pointer handling are crucial
+real time operating systems improve system efficiency
+embedded systems are used in automotive and iot applications
+iot devices communicate using mqtt http and coap protocols
+wireless communication includes wifi bluetooth zigbee lora
+signal processing is important for communication systems
+electronics engineers design circuits using analog and digital components
